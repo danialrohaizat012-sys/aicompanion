@@ -4,6 +4,8 @@ Website for **NURI**, a desktop AI companion in development by Cipta Robo, built
 
 > **In development.** NURI is not for sale yet. RM999 is the target price and includes the Slim charging dock and a free engraving (`NURI` + the companion's name). The Nest Dock is +RM50. Rover and Board prices are to be announced.
 
+> **Portfolio direction (28 Nov 2026):** Nadi = software assistant; Nuri = desktop robot; Nuri Pocket = modular portable companion. The former Nuri desktop Strap Clip / Go Cradle section has been retired from the website. Desktop suits, charging docks, Rover and Board remain distinct concepts. Nuri Pocket will use its own hardware and accessories after prototyping.
+
 ## Pages
 
 | Page | What it is |
